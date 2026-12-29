@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://ajelectricians.co.uk/sitemap.xml

@@ -1,0 +1,19 @@
+body.ev-refresh {background:#fff}
+.ev-refresh .mast{padding:0;display:block;position:relative;z-index:30}
+.ev-refresh .button:not(.outline){color:#fff}
+.ev-refresh h1{line-height:1.15}
+.ev-refresh #wizard{scroll-margin-top:25px}
+.ev-refresh dialog:not(.mobile-menu){color:var(--ink);background:#fff;max-width:min(90vw,520px)}
+.ev-refresh dialog:not(.mobile-menu) h2{font-size:1.6rem;margin:0 0 12px}
+.ev-refresh dialog:not(.mobile-menu) p+p{margin-top:12px}
+.ev-refresh dialog:not(.mobile-menu) a{text-decoration:underline}
+
+/* Extra image space for visually smaller product assets, without zoom cropping. */
+.ev-refresh .tile .media.ev-media-enlarged{width:48%;flex:0 0 48%;min-width:0;min-height:190px;padding:6px}
+.ev-refresh .tile .media.ev-media-enlarged img{width:100%;height:auto;max-height:260px;object-fit:contain;object-position:center}
+.ev-refresh #chargerChoices .card img.ev-selector-enlarged{width:104px;height:104px;min-width:104px;flex:0 0 104px;object-fit:contain}
+@media(max-width:480px){
+ .ev-refresh .tile .media.ev-media-enlarged{width:49%;flex-basis:49%;padding:4px;min-height:160px}
+ .ev-refresh .tile .body{min-width:0;overflow-wrap:anywhere}
+ .ev-refresh #chargerChoices .card img.ev-selector-enlarged{width:100px;height:100px;min-width:100px;flex-basis:100px}
+}

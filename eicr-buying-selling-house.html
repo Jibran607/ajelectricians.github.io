@@ -1,0 +1,216 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="index,follow"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://*.google.com https://*.google.co.uk https://*.gstatic.com https://*.google-analytics.com https://*.googletagmanager.com https://*.googleadservices.com https://*.doubleclick.net; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.google.com https://*.google.co.uk https://*.gstatic.com https://*.google-analytics.com https://*.googleadservices.com https://*.doubleclick.net; connect-src 'self' https://formspree.io https://*.google.com https://*.google.co.uk https://*.gstatic.com https://*.google-analytics.com https://*.googletagmanager.com https://*.googleadservices.com https://*.doubleclick.net https://ad.doubleclick.net; form-action 'none'; frame-src 'self' https://*.google.com https://*.doubleclick.net; base-uri 'none'"><title>EICR when buying or selling a house | A &amp; J Electricians</title><meta name="description" content="A separate electrical inspection can help you understand the condition of a property’s fixed wiring before you buy or sell."><link rel="canonical" href="https://ajelectricians.co.uk/eicr-buying-selling-house.html"><link rel="stylesheet" href="/design.css"><script src="/eicr-pricing.js" defer></script><script src="/staging-submit.js"></script><script src="/release-config.js"></script><script src="/release-runtime.js"></script></head><body class="has-sticky-call"><header class="mast"><div class="wrap bar"><a class="brand" href="/" aria-label="A and J Electricians home"><span class="brand-mark"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m13 2-9 12h7l-1 8 10-12h-7z"/></svg></span><span><strong>A &amp; J</strong><small>ELECTRICIANS</small></span></a><nav class="desktop" aria-label="Main menu"><details class="desktop-services"><summary>Services</summary><ul><li class="nav-eicr"><details><summary>EICR &amp; electrical testing</summary><ul><li><a href="/eicr.html">EICR certificates</a></li><li><a href="/eicr-certificate-cost.html">EICR certificate cost</a></li><li><a href="/eicr-test.html">What happens during an EICR test</a></li><li><a href="/landlord-eicr.html">Landlord electrical safety reports</a></li><li><a href="/eicr-buying-selling-house.html">EICRs when buying or selling a home</a></li></ul></details></li><li><a href="/general-electrical.html">General electrical work</a></li><li><a href="/Evchargers.html">EV charger installation</a></li><li><a href="/fusebox-rewire.html">Fuseboxes &amp; rewiring</a></li><li><a href="/fire-alarms.html">Fire alarms</a></li></ul></details><a href="/#coverage">Areas we cover</a><a href="/blog.html">Blog</a><a href="/#about">About us</a><a href="/#contact">Contact us</a></nav>
+<a class="header-action" href="#quote">Get a free instant quote</a>
+<button type="button" class="mobile menu-toggle" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+</div></header>
+<dialog class="mobile-menu" id="mobile-menu" aria-labelledby="menu-title">
+  <div class="menu-head"><strong id="menu-title">Menu</strong><button type="button" aria-label="Close menu" class="menu-close" autofocus>×</button></div>
+  <nav aria-label="Mobile menu"><a href="/">Home</a><details class="mobile-services"><summary>Services</summary><ul><li class="nav-eicr"><details><summary>EICR &amp; electrical testing</summary><ul><li><a href="/eicr.html">EICR certificates</a></li><li><a href="/eicr-certificate-cost.html">EICR certificate cost</a></li><li><a href="/eicr-test.html">What happens during an EICR test</a></li><li><a href="/landlord-eicr.html">Landlord electrical safety reports</a></li><li><a href="/eicr-buying-selling-house.html">EICRs when buying or selling a home</a></li></ul></details></li><li><a href="/general-electrical.html">General electrical work</a></li><li><a href="/Evchargers.html">EV charger installation</a></li><li><a href="/fusebox-rewire.html">Fuseboxes &amp; rewiring</a></li><li><a href="/fire-alarms.html">Fire alarms</a></li></ul></details><a href="/#coverage">Areas we cover</a><a href="/blog.html">Blog</a><a href="/#about">About us</a><a href="/#contact">Contact us</a><a href="/#quote">Get a free quote</a></nav>
+</dialog><main><section class="hero"><div class="wrap eicr-hero"><p class="crumb"><a href="/">Home</a> / <a href="/eicr.html">EICR</a></p><h1>EICR when buying or selling a house</h1><p class="lede">A separate electrical inspection can help you understand the condition of a property’s fixed wiring before you buy or sell.</p><div class="actions"><a class="button" href="#quote">Get a free instant quote</a></div></div><div class="wrap eicr-wizard" id="quote">
+    <div class="quote-hero"><p class="eyebrow">Get an EICR quote</p><h2>Choose your property type</h2></div><p class="quote-sub">Fill in the form for an instant residential EICR price, or request a tailored commercial quote.</p>
+
+    <div class="quote-grid" aria-label="Choose property category">
+      <button type="button" class="quote-choice" id="residentialBtn" aria-pressed="false"><span class="label">Residential Property</span></button>
+      <button type="button" class="quote-choice" id="commercialBtn" aria-pressed="false"><span class="label">Commercial Property</span></button>
+    </div>
+
+    <!-- Quote wizard -->
+    <form class="formspree-io quote-section" id="quoteWizard" style="display:none;"
+          action="#preview-only" method="POST" onsubmit="return window.AJPreviewSubmit.run(event, submitViaAjaxQuote)">
+      <h2 id="wizardHeading">Property Information:</h2>
+      <input type="hidden" name="category" id="qCategory" value="Residential">
+
+      <fieldset class="fieldset" id="typeFieldset">
+        <legend>Property Type:</legend>
+        <div class="options" id="propertyTypeOptions">
+          <label class="option"><input type="radio" name="propType" value="Mid Terraced House"> Mid Terraced House</label>
+          <label class="option"><input type="radio" name="propType" value="End Terraced / Semi House"> End Terraced / Semi House</label>
+          <label class="option"><input type="radio" name="propType" value="Detached House"> Detached House</label>
+          <label class="option"><input type="radio" name="propType" value="Detached Bungalow"> Detached Bungalow</label>
+          <label class="option"><input type="radio" name="propType" value="Semi Detached Bungalow"> Semi Detached Bungalow</label>
+          <label class="option"><input type="radio" name="propType" value="Flat / Maisonette / Other"> Flat / Maisonette / Other</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="fieldset" id="bedFieldset">
+        <legend>Number of Bedrooms:</legend>
+        <div class="options">
+          <label class="option"><input type="radio" name="bedrooms" value="Studio"> Studio</label>
+          <label class="option"><input type="radio" name="bedrooms" value="1"> 1 Bedroom</label>
+          <label class="option"><input type="radio" name="bedrooms" value="2"> 2 Bedrooms</label>
+          <label class="option"><input type="radio" name="bedrooms" value="3"> 3 Bedrooms</label>
+          <label class="option"><input type="radio" name="bedrooms" value="4"> 4 Bedrooms</label>
+          <label class="option"><input type="radio" name="bedrooms" value="5+"> 5+ Bedrooms</label>
+        </div>
+      </fieldset><fieldset class="fieldset" id="commercialScope" hidden disabled>
+ <legend>Commercial installation details</legend>
+ <label for="fuseBoards">Number of fuse boxes</label>
+ <select id="fuseBoards" name="fuse_boards" required><option value="">Choose number</option><option>1</option><option>2</option><option>3</option><option>4+</option><option>Not sure</option></select>
+ <label for="approxCircuits">Approximate number of circuits (or enter Not sure)</label>
+ <input id="approxCircuits" name="approx_circuits" list="circuitChoices" placeholder="e.g. 40 or Not sure" required pattern="[0-9]+|Not sure" title="Enter a number or Not sure">
+ <datalist id="circuitChoices"><option value="Not sure"></datalist>
+ <p>Enter the number if known, or choose Not sure. We will confirm a tailored price after reviewing your details.</p>
+ </fieldset>
+
+      <div class="divider"></div>
+
+      <div class="fieldset">
+        <label class="field-title" for="postcode">Property Postcode</label>
+        <input type="text" id="postcode" name="postcode" placeholder="Enter full postcode">
+      </div>
+
+      <div class="fieldset">
+        <label class="field-title" for="address">Property Address</label>
+        <input type="text" id="address" name="address" placeholder="Enter full address here">
+      </div>
+
+      <!-- Telephone box for the quote wizard -->
+      <div class="fieldset">
+        <label class="field-title" for="qTel">Telephone</label>
+        <input type="tel" id="qTel" name="tel" placeholder="Mobile or landline (optional)">
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="fieldset">
+        <p class="field-title">Your Details</p>
+        <label for="qName">Name</label>
+        <input type="text" id="qName" name="name" placeholder="Your full name" required>
+        <label for="qEmail">Email Address</label>
+        <input type="email" id="qEmail" name="email" placeholder="name@example.com" required>
+        <label for="qMore">More Info</label>
+        <textarea id="qMore" name="moreInfo" rows="4" placeholder="Access, parking, preferred times, tenancy status, etc."></textarea>
+      </div>
+
+      <!-- honeypot -->
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+      <div class="divider"></div>
+      <textarea name="message" id="qMessage" style="display:none;"></textarea>
+      <button type="submit" class="quote-cta" id="finalPriceBtn">Get your instant EICR price</button>
+      <div class="final-price" id="finalPriceBox" aria-live="polite"></div><p class="quote-help">If the property has unusual access, extra fuse boxes or a separate supply, tell us so we can confirm what’s included.</p>
+    </form></div></section><section class="section wrap prose"><h2>What to send for a quote</h2><p>Send the postcode, property type, who will arrange access and any dates you’re working towards. If there are extensions, a garage or multiple fuse boards, mention those too.</p></section><section class="section wrap prose"><h2>Electrical checks when buying a house</h2><p>A standard home survey is not a full electrical test. Ask the seller for any recent electrical report. A homebuyer EICR can flag faults in the fixed wiring and potential fire or electric shock hazards within the agreed inspection scope. It helps you distinguish urgent repairs from improvements you could plan after moving in. See <a href="https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/home-buyers/">Electrical Safety First’s homebuyer guidance</a>.</p></section><section class="section wrap prose"><h2>Selling a home: have answers ready for buyers</h2><p>You do not normally need an EICR to sell a home in England. A recent report gives buyers something concrete to review. If the report flags a concern, you have time to get a repair quote or arrange the work before a buyer raises it. Gather any existing EICR and installation certificates; a new EICR does not replace certificates for earlier work. See <a href="https://www.gov.uk/selling-a-home/preparing-to-sell">GOV.UK’s guidance on preparing to sell</a>.</p></section><section class="section wrap prose"><h2>Before you book</h2><details class="aj-faq"><summary>How do I arrange access before completion?</summary><p>Agree access with the seller or estate agent and tell us who will let us in.</p></details><details class="aj-faq"><summary>Can you check garage or outbuilding electrics?</summary><p>Tell us when requesting a quote so we can confirm the supply, access and what will be included.</p></details><details class="aj-faq"><summary>Can I get a separate repair quote?</summary><p>Yes, ask after receiving the report. The inspection explains what was found; a repair quote is separate.</p></details></section><section class="section wrap prose"><h2>Customer reviews</h2><p>Read what customers say about A &amp; J Electricians before booking.</p><a href="https://maps.app.goo.gl/5X3nxv6HpEbKxgWp9" class="button outline" target="_blank" rel="noopener">Read reviews on Google</a></section><nav aria-label="EICR guides" class="eicr-guide wrap"><strong>Explore EICR services</strong><div class="area-links"><a href="/eicr.html">EICR certificates</a><a href="/eicr-certificate-cost.html">EICR certificate cost</a><a href="/eicr-test.html">What happens during an EICR test</a><a href="/landlord-eicr.html">Landlord electrical safety reports</a><a href="/eicr-buying-selling-house.html" aria-current="page">EICRs when buying or selling a home</a></div></nav><section class="section pale"><div class="wrap details-grid"><div><p class="eyebrow">Prefer to speak?</p><h2>Ask us about your inspection</h2><p>We can help with access, the report or a quote.</p><div class="actions"><a class="button outline" href="tel:+447837184672">Call 07837 184 672</a></div></div><div class="contact"><h3>Send us a message</h3><form class="formspree-io" action="#preview-only" method="POST" onsubmit="return window.AJPreviewSubmit.run(event, submitViaAjaxContact)">
+        <input type="text" name="_gotcha" style="display:none">
+        <label for="review-field-1">Your Email:</label><input id="review-field-1" type="email" name="email" required>
+        <label for="review-field-2">Phone Number:</label><input id="review-field-2" type="tel" name="phone" required>
+        <label for="review-field-3">Address:</label><input id="review-field-3" type="text" name="address" required>
+        <label for="review-field-4">Further Information:</label><textarea id="review-field-4" name="moreInfo" rows="4" placeholder="Tell us anything useful (parking, access, preferred dates, tenancy status, etc.)"></textarea>
+        <button type="submit">Send Message &amp; Book</button>
+      </form></div></div></section><noscript><p class="wrap">To submit this form, enable JavaScript or call <a href="tel:+447837184672">07837 184 672</a>.</p></noscript></main><footer><div class="wrap footer-grid homepage-footer"><div><strong>A &amp; J Electricians</strong><p>Bradford, West Yorkshire<br>Mon–Fri, 9 am–5 pm</p><a href="tel:+447837184672">07837 184 672</a></div>
+
+<div><strong>Accreditations</strong><div class="badges"><img src="/napit.jpg" alt="NAPIT registered"><img src="/part-p.png" alt="Part P compliant"></div></div></div></footer><script>
+    // ======= AJAX helpers to keep redirect on our domain (free Formspree) =======
+    async function postToFormspree(form, formName){ return window.AJPreviewSubmit.submit(form, formName); }
+
+    function submitViaAjaxContact(e){
+      e.preventDefault();
+      return postToFormspree(e.target, 'eicr-house-sale-contact');
+    }
+
+    function submitViaAjaxQuote(e){
+      e.preventDefault();
+      // Build price + message before sending, then AJAX submit
+      const form = e.target;
+      const mode = form.dataset.mode || 'res';
+      const type = form.querySelector('input[name="propType"]:checked');
+      const bedsInput = form.querySelector('input[name="bedrooms"]:checked');
+      const bedsVal = (mode === 'com') ? null : (bedsInput ? bedsInput.value : null);
+
+      if (!type){ e.preventDefault(); window.AJPreviewSubmit.showStatus(form,'Please choose a property type.'); return false; }
+      if (mode !== 'com' && !bedsVal){ e.preventDefault(); window.AJPreviewSubmit.showStatus(form,'Please choose number of bedrooms.'); return false; }
+
+      const price = mode === 'com' ? null : window.AJEICRPricing.residential(bedsVal);
+      if (mode !== 'com' && price === null) { e.preventDefault(); window.AJPreviewSubmit.showStatus(form,'Please choose a valid number of bedrooms.'); return false; }
+      const postcode = (document.getElementById('postcode').value || '').trim();
+      const address  = (document.getElementById('address').value || '').trim();
+      const qTel     = (document.getElementById('qTel').value || '').trim();
+      const qName    = (document.getElementById('qName').value || '').trim();
+      const qEmail   = (document.getElementById('qEmail').value || '').trim();
+      const qMore    = (document.getElementById('qMore').value || '').trim();
+
+      const finalPriceBox = document.getElementById('finalPriceBox');
+      finalPriceBox.style.display = 'block';
+      finalPriceBox.textContent = mode === 'com' ? 'Commercial quote — we will confirm your price after reviewing your details.' : `Your instant EICR price: £${price}.00`;
+
+      document.getElementById('qMessage').value = [
+        (mode === 'com' ? 'Commercial quote request' : 'Instant quote request'),
+        `Category: ${mode === 'com' ? 'Commercial' : 'Residential'}`,
+        `Property Type: ${type.value}`,
+        (mode === 'com' ? null : `Bedrooms: ${bedsVal}`),
+        (mode === 'com' ? `Fuse boxes: ${form.elements.fuse_boards.value}; Approximate circuits: ${form.elements.approx_circuits.value}` : null),
+        `Postcode: ${postcode || '(not provided)'}`,
+        `Address: ${address || '(not provided)'}`,
+        `Telephone: ${qTel || '(not provided)'}`,
+        `Name: ${qName || '(not provided)'}`,
+        `Email: ${qEmail || '(not provided)'}`,
+        (qMore ? `More Info: ${qMore}` : null),
+        (mode === 'com' ? null : `Instant Price: £${price}.00`)
+      ].filter(Boolean).join('\n');
+
+      e.preventDefault();
+      return postToFormspree(form, 'eicr-house-sale');
+    }
+
+    // ======= Mobile menu + wizard toggling (unchanged) =======
+    document.addEventListener('DOMContentLoaded', () => {
+
+      const quoteWizard = document.getElementById('quoteWizard');
+      const residentialBtn = document.getElementById('residentialBtn');
+      const commercialBtn = document.getElementById('commercialBtn');
+      const propTypeContainer = document.getElementById('propertyTypeOptions');
+      const bedFieldset = document.getElementById('bedFieldset');
+      const qCategory = document.getElementById('qCategory');
+
+      function setButtons(active) {
+        residentialBtn.setAttribute('aria-pressed', active==='res');
+        commercialBtn.setAttribute('aria-pressed', active==='com');
+        residentialBtn.classList.toggle('active', active==='res');
+        commercialBtn.classList.toggle('active', active==='com');
+      }
+
+      function setMode(mode) {
+        quoteWizard.style.display = 'block';
+        setButtons(mode);
+
+        if (mode === 'com') {
+          propTypeContainer.innerHTML = `
+            <label class="option"><input type="radio" name="propType" value="Retail/Shop"> Retail / Shop</label>
+            <label class="option"><input type="radio" name="propType" value="Office"> Office</label>
+            <label class="option"><input type="radio" name="propType" value="Warehouse"> Warehouse</label>
+            <label class="option"><input type="radio" name="propType" value="Restaurant/Cafe"> Restaurant / Cafe</label>
+            <label class="option"><input type="radio" name="propType" value="Industrial Unit"> Industrial Unit</label>
+            <label class="option"><input type="radio" name="propType" value="Other Commercial"> Other Commercial</label>
+          `;
+          bedFieldset.style.display = 'none'; bedFieldset.disabled = true;
+          document.getElementById('commercialScope').hidden = false; document.getElementById('commercialScope').disabled = false;
+          document.getElementById('finalPriceBtn').textContent = 'Request a quote';
+          qCategory.value = 'Commercial';
+        } else {
+          propTypeContainer.innerHTML = `
+            <label class="option"><input type="radio" name="propType" value="Mid Terraced House"> Mid Terraced House</label>
+            <label class="option"><input type="radio" name="propType" value="End Terraced / Semi House"> End Terraced / Semi House</label>
+            <label class="option"><input type="radio" name="propType" value="Detached House"> Detached House</label>
+            <label class="option"><input type="radio" name="propType" value="Detached Bungalow"> Detached Bungalow</label>
+            <label class="option"><input type="radio" name="propType" value="Semi Detached Bungalow"> Semi Detached Bungalow</label>
+            <label class="option"><input type="radio" name="propType" value="Flat / Maisonette / Other"> Flat / Maisonette / Other</label>
+          `;
+          bedFieldset.style.display = ''; bedFieldset.disabled = false;
+          document.getElementById('commercialScope').hidden = true; document.getElementById('commercialScope').disabled = true;
+          document.getElementById('finalPriceBtn').textContent = 'Get your instant EICR price';
+          qCategory.value = 'Residential';
+        }
+        quoteWizard.dataset.mode = mode; document.getElementById('finalPriceBox').textContent = '';
+      }
+
+      function toggleMode(mode){
+        if (quoteWizard.style.display !== 'none' && quoteWizard.dataset.mode === mode){
+          quoteWizard.style.display = 'none';
+          setButtons(null);
+          return;
+        }
+        setMode(mode);
+      }
+      residentialBtn.addEventListener('click', () => toggleMode('res'));
+      commercialBtn.addEventListener('click', () => toggleMode('com'));
+    });
+  </script><script src="/navigation.js" defer></script><a class="callbar" href="tel:+447837184672"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3H4a1 1 0 0 0-1 1 17 17 0 0 0 17 17 1 1 0 0 0 1-1v-3l-5-2-2 2a14 14 0 0 1-7-7l2-2z"/></svg><span>Call now: 07837 184 672</span></a>
+</body></html>
