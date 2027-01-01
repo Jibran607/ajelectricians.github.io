@@ -68,7 +68,39 @@
     if (isLive()) {
       if (!(fd instanceof FormData)) throw Error('Missing form data');
       if (name) fd.set('form_name', name);
-      return fetch('https://formspree.io/f/xqaldnbl', { method:'POST', body:fd, headers:{Accept:'application/json'} });
+      const config=window.AJReleaseConfig || {};
+      if (config.formProvider !== 'formspark') {
+        // Verified production transport. Explicit release-config rollback; never
+        // retry via another provider after an ambiguous network outcome.
+        return fetch('https://formspree.io/f/xqaldnbl', { method:'POST', body:fd, headers:{Accept:'application/json'} });
+      }
+      const endpoint=new URL(config.formsparkEndpoint || '');
+      if (endpoint.protocol !== 'https:' || endpoint.hostname !== 'submit-form.com' ||
+          endpoint.port || endpoint.username || endpoint.password || endpoint.search || endpoint.hash ||
+          !/^\/[A-Za-z0-9_-]+$/.test(endpoint.pathname) || endpoint.pathname==='/echo') {
+        throw Error('Formspark endpoint is not configured');
+      }
+      const data=Object.create(null);
+      for (const [field,value] of fd.entries()) {
+        if (typeof value !== 'string') throw Error('Unexpected file input');
+        if (Object.hasOwn(data,field)) data[field]=[].concat(data[field],value);
+        else data[field]=value;
+      }
+      // All current forms use an email field, which Formspark uses for Reply-To.
+      // Preserve all existing form fields and do not send personal data to GTM.
+      const response=await fetch(endpoint.href,{method:'POST',redirect:'error',
+        headers:{Accept:'application/json','Content-Type':'application/json'},
+        body:JSON.stringify(data)});
+      if(!response.ok) return response;
+      // Provider documentation: accepted submissions return HTTP 200 and the
+      // submitted JSON. Guard against HTML or a generic success-looking page.
+      const received=await response.clone().json().catch(()=>null);
+      if(response.status!==200 || !received || typeof received!=='object' ||
+         received.form_name!==name) {
+        return new Response(JSON.stringify({error:'Unable to confirm your request. Please call 07837 184 672 before trying again.'}),
+          {status:502,headers:{'Content-Type':'application/json'}});
+      }
+      return response;
     }
     // For private QA only; never forward a request to any external provider.
     const scenario = new URLSearchParams(location.search).get('preview-result');
